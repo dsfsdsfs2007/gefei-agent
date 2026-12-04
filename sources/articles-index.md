@@ -1,6 +1,6 @@
 # 公众号「哥飞」文章全索引
 
-共 867 篇（2019-10-14 至 2026-11-08，已去重），其中 590 篇有公开 mp.weixin 链接。卡片中以 `YYYYMMDD` 引用的文章可按日期在此查到。本仓库不含文章正文，请到公众号「哥飞」阅读原文。
+共 868 篇（2019-10-14 至 2026-11-08 的 867 篇，另补 2026-12-03 一篇；2026-11-09 至 2026-12-02 未逐篇收入，已去重），其中 591 篇有公开 mp.weixin 链接。卡片中以 `YYYYMMDD` 引用的文章可按日期在此查到。本仓库不含文章正文，请到公众号「哥飞」阅读原文。
 
 | 日期 | 标题 | 原文链接 |
 |---|---|---|
@@ -871,3 +871,4 @@
 | 2026-11-06 | 【哥飞SEO教程】设了 Canonical，谷歌还是收录了复制站：我单日 1 万点击的新站就这么掉了排名 | https://mp.weixin.qq.com/s?src=11&timestamp=1794211495&ver=7077&signature=3KqYhEVuzGbluhKHvgjH5GXRGBrFHBcgn8cE5Qb8oA-jys3i9*hcNQG7iA5ETkbMVKPEmsqPKjendEV2QB66M4BRU5BuIxvBmBBNo*eTp2IHpl5GzBfXkfFxhEYlHM61&new=1&nwr_flag=1 |
 | 2026-11-06 | 哥飞联合谷歌等一起在上海办了一场 AI 出海与增长探索峰会 | https://mp.weixin.qq.com/s?src=11&timestamp=1794211515&ver=7077&signature=3KqYhEVuzGbluhKHvgjH5GXRGBrFHBcgn8cE5Qb8oA8U6mWBYJ5F7RpgNhRV0bTnnr6UmH6LJ56Y9Krmd1bXmiAirh4kQarp*hBYnxWhjR6y9d2I754jz3GJaED7Agzq&new=1&nwr_flag=1 |
 | 2026-11-08 | 【哥飞SEO教程】花了1.7万美元买外链，没把老站救回来 | https://mp.weixin.qq.com/s?src=11&timestamp=1794211495&ver=7077&signature=3KqYhEVuzGbluhKHvgjH5GXRGBrFHBcgn8cE5Qb8oA9goq12ckhicOH55Nj1ywg4CxuTTgT-NRU9ubiQSFhS7gWcDZhIeWxs7EcuWlBXokDUoNVZYjnB48RNgLdBbrTE&new=1&nwr_flag=1 |
+| 2026-12-03 | 我在深圳讲的19个SEO实战技巧，2026年依然有效 | https://mp.weixin.qq.com/s/2cekZlTUysFMIlBG-Fxweg |
