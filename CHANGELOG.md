@@ -1,5 +1,10 @@
 # 更新记录
 
+## 2026-12-12（自定义技能：游戏新词批量筛选）
+
+- 新增独立技能 `game-keyword-batch-eval/SKILL.md`，并同步路由副本 `gefei/references/capabilities/game-keyword-batch-eval.md`。这是苏维（Wei Su）基于哥飞方法编写的自定义批量判词技能，不是哥飞原话，也不是公众号蒸馏。用于一批（通常 10–100 个）游戏相关候选词，按「粗筛漏斗 → 趋势中筛 → 竞争深挖 → 四档分级」判断优先做、观察、谨慎 / 仅做内页，或不做。
+- 总路由 `gefei/SKILL.md`、能力索引 `gefei/references/capability-index.md`、`capability-destinations.json` 与 README 能力列表已登记该技能。已安装时优先直接使用独立技能；单个词的判词仍用 `gefei-keyword-evaluation`。未改写既有哥飞原文卡片，也未重算 `BUILD_MANIFEST.json` 的哈希。
+
 ## 2026-12-08（苏维的执行规则：新词搜索量低不单独判不做）
 
 - 判词卡（独立卡 `gefei-keyword-evaluation/SKILL.md` 与路由副本 `gefei/references/capabilities/gefei-keyword-evaluation.md`）增加苏维的执行规则：新词的 Google Ads 月搜索量为 0、10 或查不到，不得单独作为「不做」的理由。规划师一般只显示到上个月，实时兴趣看 Google Trends。新词改看趋势曲线、来源讨论、搜索结果形态，以及品牌 / 版权 / 假冒官网风险；量还没跟上时可以「观察」。月量缺失时不用 KGR 分母把词算成难做。不放松其他否决：假冒官网、版权 / IP、普通词同形、曲线已掉、搜索结果不对题。也不等于每个低量新词都要做。老词若搜索量已有时间被记录且持续很低，低需求仍可支持「不做」。

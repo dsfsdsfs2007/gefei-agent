@@ -2,8 +2,8 @@
   "generated_by": "cangjie-tools v2.5.0",
   "bundle_id": "bundle.gefei",
   "router_entrypoint": "gefei",
-  "entrypoint_count": 8,
-  "capability_count": 13,
+  "entrypoint_count": 9,
+  "capability_count": 14,
   "destinations": {
     "cap.gefei.first-site-roadmap": {
       "promoted_to": "gefei-first-site-roadmap",
@@ -16,6 +16,10 @@
     "cap.gefei.keyword-evaluation": {
       "promoted_to": "gefei-keyword-evaluation",
       "router_view": "gefei/references/capabilities/gefei-keyword-evaluation.md"
+    },
+    "cap.gefei.game-keyword-batch-eval": {
+      "promoted_to": "game-keyword-batch-eval",
+      "router_view": "gefei/references/capabilities/game-keyword-batch-eval.md"
     },
     "cap.gefei.intent-site-structure": {
       "promoted_to": "gefei-intent-site-structure",

@@ -5,6 +5,7 @@
 | cap.gefei.first-site-roadmap | 零到第一个出海站：练手站台阶与阶段目标 | critical | 规划第一个出海网站；练手站做到什么程度；月入目标要做几个站 | 第一个站、练手站、新手村、路线图、起步、从0到1、阶段目标 | capabilities/gefei-first-site-roadmap.md |
 | cap.gefei.keyword-discovery | 找新词与找需求 | critical | 找新词；挖需求；找下一个关键词 | 新词、找词、挖需求、蓝海词、热词、谷歌趋势、Google Trends、sitemap、keyword research | capabilities/gefei-keyword-discovery.md |
 | cap.gefei.keyword-evaluation | 判断关键词值不值得做 | critical | 判断关键词能不能做；比较候选词；KGR/KD 计算 | 值不值得做、能不能做、KD、KGR、intitle、CPC、竞争度、关键词难度 | capabilities/gefei-keyword-evaluation.md |
+| cap.gefei.game-keyword-batch-eval | 游戏新词批量筛选（苏维自定义） | high | 批量筛选游戏候选词；几十个词分成优先做、观察、谨慎或不做 | 游戏新词、批量判词、批量筛选、候选词、四档分级、优先做、观察 | capabilities/game-keyword-batch-eval.md |
 | cap.gefei.intent-site-structure | 搜索意图与网站结构规划 | high | 分析搜索意图；规划网站结构；URL 与内链规划 | 搜索意图、search intent、页面类型、网站结构、URL、内链、一个关键词一个页面 | capabilities/gefei-intent-site-structure.md |
 | cap.gefei.onpage-launch | 站内 SEO 与上线收录清单 | high | 做站内SEO；上线并提交收录；新站页面放量；危险网站提示 | TDH、TDK、on-page、元标签、上线、部署、Vercel、Cloudflare、收录、sitemap、域名、危险网站 | capabilities/gefei-onpage-launch.md |
 | cap.gefei.gsc-diagnosis | GSC 信号诊断与排名恢复 | high | 诊断收录问题；排名下降恢复；解读GSC提示 | GSC、Search Console、收录、索引、已发现、已抓取、曝光、排名掉了、流量下滑 | capabilities/gefei-gsc-diagnosis.md |

@@ -96,7 +96,7 @@ AI 会自己把它装成 skill。
 </details>
 
 <details>
-<summary>能力列表（13 张能力卡）</summary>
+<summary>能力列表（14 张能力卡）</summary>
 
 
 | 能力卡 | 解决什么 |
@@ -104,6 +104,7 @@ AI 会自己把它装成 skill。
 | `gefei-first-site-roadmap` ★ | 第一个出海站怎么规划、练手站做到什么程度、月入目标倒推 |
 | `gefei-keyword-discovery` ★ | 找新词、挖需求 |
 | `gefei-keyword-evaluation` ★ | 这个词能不能做、KGR/KD、商标风险 |
+| `game-keyword-batch-eval` ★ | 一批游戏新词批量筛选（优先做 / 观察 / 谨慎 / 不做）。苏维基于哥飞方法的自定义技能 |
 | `gefei-intent-site-structure` ★ | 搜索意图、网站结构、URL 与内链 |
 | `gefei-onpage-launch` ★ | 站内 SEO、上线、提交收录 |
 | `gefei-gsc-diagnosis` ★ | 不收录、掉排名、GSC 提示怎么看 |
@@ -115,7 +116,7 @@ AI 会自己把它装成 skill。
 | `gefei-competitor-research` | 估算竞品收入、关联站长、域名历史 |
 | `gefei-chatgpt-traffic` | 从 ChatGPT 拿推荐流量（GEO） |
 
-★ = 独立 Skill（`gefei-*/` 目录）；其余在路由 Skill `gefei/references/capabilities/` 里，由 `gefei` 按意图自动加载。
+★ = 独立 Skill（仓库根目录下的技能目录）；其余在路由 Skill `gefei/references/capabilities/` 里，由 `gefei` 按意图自动加载。
 
 </details>
 

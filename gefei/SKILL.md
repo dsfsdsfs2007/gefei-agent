@@ -1,13 +1,13 @@
 ---
 name: gefei
 description: |
-  当用户询问哥飞(公众号「哥飞」)本人/文章/术语概览，或涉及以下未独立成 Skill 的主题时调用：外链与早期推广(导航站提交/Reddit/PR/外链后排名波动)、程序化SEO与日更数据页、多语言与小语种、长期养站与有排名后横向扩展(养网站防老)、竞品与收入侦察(估算网站收入/流量价值/关联站长)、面向ChatGPT上站拿GEO推荐流量。以下意图优先用同包独立 Skill：gefei-first-site-roadmap(第一个站/练手站)、gefei-keyword-discovery(找新词)、gefei-keyword-evaluation(词值不值得做)、gefei-intent-site-structure(意图与结构)、gefei-onpage-launch(站内SEO与上线)、gefei-gsc-diagnosis(GSC诊断)、gefei-monetization-pricing(变现定价)。Triggers: 哥飞/养网站防老/外链/多语言/程序化SEO/站群/竞品收入估算/GEO/ChatGPT流量
+  当用户询问哥飞(公众号「哥飞」)本人/文章/术语概览，或涉及以下未独立成 Skill 的主题时调用：外链与早期推广(导航站提交/Reddit/PR/外链后排名波动)、程序化SEO与日更数据页、多语言与小语种、长期养站与有排名后横向扩展(养网站防老)、竞品与收入侦察(估算网站收入/流量价值/关联站长)、面向ChatGPT上站拿GEO推荐流量。以下意图优先用同包独立 Skill：gefei-first-site-roadmap(第一个站/练手站)、gefei-keyword-discovery(找新词)、gefei-keyword-evaluation(词值不值得做)、gefei-intent-site-structure(意图与结构)、gefei-onpage-launch(站内SEO与上线)、gefei-gsc-diagnosis(GSC诊断)、gefei-monetization-pricing(变现定价)、game-keyword-batch-eval(一批游戏新词批量筛选，苏维自定义)。Triggers: 哥飞/养网站防老/外链/多语言/程序化SEO/站群/竞品收入估算/GEO/ChatGPT流量/游戏新词/批量判词
 metadata:
   cangjie.generated-by: cangjie-tools v2.5.0
   cangjie.variant: router
   cangjie.bundle-id: bundle.gefei
-  cangjie.capability-count: 13
-  cangjie.entrypoint-count: 8
+  cangjie.capability-count: 14
+  cangjie.entrypoint-count: 9
 ---
 # 「哥飞」公众号文章合集（2019–2026，867篇） — 来源路由入口（compact pack）
 
@@ -38,6 +38,7 @@ metadata:
 | 规划第一个出海网站；练手站做到什么程度；月入目标要做几个站 | references/capabilities/gefei-first-site-roadmap.md | 已晋级为独立 Skill `gefei-first-site-roadmap`（已安装时优先直接使用；本卡仅作原文与背景补充） |
 | 找新词；挖需求；找下一个关键词 | references/capabilities/gefei-keyword-discovery.md | 已晋级为独立 Skill `gefei-keyword-discovery`（已安装时优先直接使用；本卡仅作原文与背景补充） |
 | 判断关键词能不能做；比较候选词；KGR/KD 计算 | references/capabilities/gefei-keyword-evaluation.md | 已晋级为独立 Skill `gefei-keyword-evaluation`（已安装时优先直接使用；本卡仅作原文与背景补充） |
+| 批量筛选一批游戏新词；几十个候选词分成优先做、观察、谨慎或不做 | references/capabilities/game-keyword-batch-eval.md | 自定义独立 Skill `game-keyword-batch-eval`（苏维基于哥飞方法，不是哥飞原话；已安装时优先直接使用。单个词仍用 `gefei-keyword-evaluation`） |
 | 分析搜索意图；规划网站结构；URL 与内链规划 | references/capabilities/gefei-intent-site-structure.md | 已晋级为独立 Skill `gefei-intent-site-structure`（已安装时优先直接使用；本卡仅作原文与背景补充） |
 | 做站内SEO；上线并提交收录；新站页面放量；危险网站提示 | references/capabilities/gefei-onpage-launch.md | 已晋级为独立 Skill `gefei-onpage-launch`（已安装时优先直接使用；本卡仅作原文与背景补充） |
 | 诊断收录问题；排名下降恢复；解读GSC提示 | references/capabilities/gefei-gsc-diagnosis.md | 已晋级为独立 Skill `gefei-gsc-diagnosis`（已安装时优先直接使用；本卡仅作原文与背景补充） |
