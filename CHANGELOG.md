@@ -1,5 +1,11 @@
 # 更新记录
 
+## 2026-12-15（苏维的执行规则：无 Google Trends Past 7 days 真实起量曲线，绝不单买 .com 域名重投入）
+
+- 游戏新词批量筛选卡（独立卡 `game-keyword-batch-eval/SKILL.md` 与路由副本 `gefei/references/capabilities/game-keyword-batch-eval.md`）补充苏维的执行规则：没有 Google Trends（`Past 7 days`）真实起量曲线，绝不单买 `.com` 域名重投入。明确平台站内榜单/同时在线人数（如 Roblox `Up-and-Coming`）不等于 Google 站外搜索需求；收紧「优先做」条件，无 `Past 7 days` 起量曲线的新游最高只判「观察」或「仅在已有母站发轻量内页测试」，Roblox 类同时核查有无 Codes 系统或强 Wiki 刚需。
+- 判词卡（独立卡 `gefei-keyword-evaluation/SKILL.md` 与路由副本 `gefei/references/capabilities/gefei-keyword-evaluation.md`）在 E 节紧接 2026-12-08 规则同步补充该域名重投入门槛，形成「Ads 低量不误杀 + 无 Trends 曲线不重投入」的双向护栏。
+- 本规则标明为使用者苏维的执行规则，不是哥飞原话。未改写任何既有哥飞引文，也未重算 `BUILD_MANIFEST.json` 的哈希。
+
 ## 2026-12-12（自定义技能：游戏新词批量筛选）
 
 - 新增独立技能 `game-keyword-batch-eval/SKILL.md`，并同步路由副本 `gefei/references/capabilities/game-keyword-batch-eval.md`。这是苏维（Wei Su）基于哥飞方法编写的自定义批量判词技能，不是哥飞原话，也不是公众号蒸馏。用于一批（通常 10–100 个）游戏相关候选词，按「粗筛漏斗 → 趋势中筛 → 竞争深挖 → 四档分级」判断优先做、观察、谨慎 / 仅做内页，或不做。
